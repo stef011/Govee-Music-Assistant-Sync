@@ -24,6 +24,12 @@ MODELS: Final[dict[str, Model]] = {
         True,
         "LAN control and segment streaming (15 segments) verified on real hardware.",
     ),
+    "H1AA5": Model(
+        "H1AA5",
+        80,
+        False,
+        "LAN control and segment streaming (80 segments) verified on real hardware.",
+    ),
 }
 
 
